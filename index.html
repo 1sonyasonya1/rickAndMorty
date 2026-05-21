@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Rick and Morty</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title">Search for Rick and Morty</h1>
+        <div class="search">
+            <input class="search__input" type="text" name="search" id="search" placeholder="Enter the name...">
+            <div class="search__footer">
+                <button class="search__btn search__btn--prev" type="button">Back</button>
+                <p class="search__page"></p>
+                <button class="search__btn search__btn--next" type="button">Next</button>
+            </div>
+        </div>
+        <p class="search__error"></p>
+        <div class="cards-wrapper">
+            <div class="cards"></div>
+            <div class="json">
+                <pre class="json__obj"></pre>
+            </div>
+        </div>
+        <script src="script1.js"></script>
+</body>
+
+</html>
